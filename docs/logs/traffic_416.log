@@ -1,0 +1,29 @@
+YOLOv5  v7.0-0-g915bbf2 Python-3.12.10 torch-2.7.1+cpu CPU
+
+Fusing layers... 
+YOLOv5s summary: 213 layers, 7225885 parameters, 0 gradients, 16.4 GFLOPs
+100/538 frames | {'down': 2, 'up': 2}
+200/538 frames | {'down': 2, 'up': 2}
+300/538 frames | {'down': 3, 'up': 2}
+400/538 frames | {'down': 4, 'up': 2}
+500/538 frames | {'down': 6, 'up': 3}
+538/538 frames | {'down': 6, 'up': 3}
+{
+  "processed_frames": 538,
+  "expected_frames": 538,
+  "status": "complete",
+  "source_fps": 25.0,
+  "processed_video_seconds": 21.52,
+  "up": 3,
+  "down": 6,
+  "total": 9,
+  "device": "cpu",
+  "model_load_seconds": 93.05924999999115,
+  "processing_seconds": 39.770669499994256,
+  "processing_fps": 13.527557035470014,
+  "mean_detection_ms": 28.463974163543387,
+  "timing_scope": "decode+resize+inference+tracking+draw+MPEG4 write; excludes model load and H264 transcode",
+  "output_width": 1280,
+  "output_height": 720,
+  "video_file": "annotated.mp4"
+}
