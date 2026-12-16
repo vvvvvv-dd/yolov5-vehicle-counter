@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.cache/
+weights/*.pt
+weights/*.part
+data/*.mp4
+data/*.part
+data/first_frame.jpg
+runs/
+dist/
+vendor/yolov5/
+!runs/.gitkeep

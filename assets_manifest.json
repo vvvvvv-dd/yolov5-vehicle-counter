@@ -1,0 +1,14 @@
+[
+  {
+    "path": "weights/yolov5s.pt",
+    "url": "https://github.com/ultralytics/yolov5/releases/download/v7.0/yolov5s.pt",
+    "bytes": 14808437,
+    "sha256": "8b3b748c1e592ddd8868022e8732fde20025197328490623cc16c6f24d0782ee"
+  },
+  {
+    "path": "data/vehicles.mp4",
+    "url": "https://media.roboflow.com/supervision/video-examples/vehicles.mp4",
+    "bytes": 35345757,
+    "sha256": "ac81100d9310bd4e9c02bc0b13b6492781d009742ced347766b2601be3c44ad4"
+  }
+]
