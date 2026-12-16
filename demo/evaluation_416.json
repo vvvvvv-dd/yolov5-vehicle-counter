@@ -1,0 +1,20 @@
+{
+  "up": {
+    "reference": 1,
+    "predicted": 1,
+    "absolute_error": 0,
+    "relative_error_percent": 0.0
+  },
+  "down": {
+    "reference": 4,
+    "predicted": 4,
+    "absolute_error": 0,
+    "relative_error_percent": 0.0
+  },
+  "frame_range": [
+    100,
+    537
+  ],
+  "reference_type": "Assistant visual review of unannotated raw frames sampled every 12 frames, before inspecting detector predictions. Not an independent human annotation or benchmark ground truth.",
+  "note": "Aggregate directional counts only. Equal counts do not establish per-event precision/recall."
+}

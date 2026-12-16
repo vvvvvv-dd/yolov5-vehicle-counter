@@ -1,0 +1,10 @@
+﻿frame,time_seconds,track_id,class_name,direction,crossing_x
+9,0.36,2,car,down,507.0
+19,0.76,1,car,up,932.9
+21,0.84,4,car,down,514.5
+81,3.24,7,car,up,923.9
+210,8.4,5,car,down,407.2
+346,13.84,15,car,down,379.8
+414,16.56,16,bus,down,379.0
+421,16.84,18,car,up,947.6
+481,19.24,17,car,down,400.7
