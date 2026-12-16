@@ -1,0 +1,12 @@
+{
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+  "torch": "2.7.1+cpu",
+  "torchvision": "0.22.1+cpu",
+  "opencv": "4.10.0",
+  "cuda_available": false,
+  "torch_cuda": null,
+  "upstream_commit": "915bbf294bb74c859f0b41f1c23bc395014ea679",
+  "installed_gpu": "NVIDIA GeForce RTX 5060 Laptop GPU, 8151 MiB"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "processed_frames": 30,
+  "run_dir": "runs\\gui_20261216_075838_800483",
+  "checks": [
+    "real Start button invocation",
+    "background processing",
+    "progress and counts update",
+    "completion state",
+    "output-folder button enabled",
+    "saved screenshot"
+  ]
+}

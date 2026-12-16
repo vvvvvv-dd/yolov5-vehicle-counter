@@ -1,0 +1,18 @@
+{
+  "source": "data/vehicles.mp4",
+  "source_sha256": "ac81100d9310bd4e9c02bc0b13b6492781d009742ced347766b2601be3c44ad4",
+  "method": "Assistant visual review of unannotated raw frames sampled every 12 frames, before inspecting detector predictions. Not an independent human annotation or benchmark ground truth.",
+  "line_y_ratio": 0.6,
+  "evaluation_frame_range_inclusive": [100, 537],
+  "reason_for_range": "Exclude initial frame boundary ambiguity: a truck starts on the counting line and initial tracks need confirmation. All events in the evaluation range are clearly visible in raw sheets.",
+  "reference_up": 1,
+  "reference_down": 4,
+  "events": [
+    {"frame_interval": [204, 216], "direction": "down", "description": "black passenger car in left carriageway"},
+    {"frame_interval": [336, 360], "direction": "down", "description": "gray passenger car ahead of second white truck"},
+    {"frame_interval": [408, 432], "direction": "down", "description": "second white articulated truck"},
+    {"frame_interval": [408, 420], "direction": "up", "description": "white passenger car in right carriageway"},
+    {"frame_interval": [468, 492], "direction": "down", "description": "dark passenger car behind second white truck"}
+  ],
+  "limitations": "One daylight static-camera clip; frame intervals are approximate. User/teacher should independently review the supplied raw-frame sheets before treating reference counts as human ground truth. Does not measure detection mAP or tracking IDF1."
+}
